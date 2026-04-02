@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موقع تجريبي - تم نشره من بيئة MiniMax</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            padding: 50px;
+            text-align: center;
+            max-width: 600px;
+            width: 100%;
+        }
+
+        h1 {
+            color: #667eea;
+            margin-bottom: 20px;
+            font-size: 2.5em;
+        }
+
+        .badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 10px 25px;
+            border-radius: 50px;
+            font-size: 0.9em;
+            margin: 20px 0;
+        }
+
+        .info {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            text-align: right;
+        }
+
+        .info h3 {
+            color: #333;
+            margin-bottom: 15px;
+        }
+
+        .info p {
+            color: #666;
+            margin: 8px 0;
+        }
+
+        .btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 15px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: transform 0.3s;
+            margin: 10px;
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+        }
+
+        .status {
+            margin-top: 30px;
+            padding: 20px;
+            background: linear-gradient(135deg, #11998e, #38ef7d);
+            color: white;
+            border-radius: 10px;
+        }
+
+        .status h2 {
+            margin-bottom: 10px;
+        }
+
+        .emoji {
+            font-size: 4em;
+            margin-bottom: 20px;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 15px;
+            margin: 30px 0;
+        }
+
+        .feature {
+            background: linear-gradient(135deg, #667eea22, #764ba222);
+            padding: 20px;
+            border-radius: 10px;
+            border: 1px solid #667eea33;
+        }
+
+        .feature-icon {
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+
+        .feature-text {
+            font-size: 0.9em;
+            color: #667eea;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="emoji">🚀</div>
+        <h1>مرحباً بالعالم!</h1>
+        
+        <div class="badge">
+            ✨ تم نشر هذا الموقع من بيئة MiniMax Agent ✨
+        </div>
+
+        <div class="info">
+            <h3>📋 معلومات النشر</h3>
+            <p><strong>🕐 وقت النشر:</strong> <span id="deploy-time"></span></p>
+            <p><strong>🌍 البيئة:</strong> Cloud Sandbox</p>
+            <p><strong>🔧 الأداة:</strong> MiniMax Deploy Tool</p>
+        </div>
+
+        <div class="features">
+            <div class="feature">
+                <div class="feature-icon">🌐</div>
+                <div class="feature-text">مواقع ويب</div>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">🤖</div>
+                <div class="feature-text">بوتات تيليجرام</div>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">🔌</div>
+                <div class="feature-text">REST APIs</div>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">📱</div>
+                <div class="feature-text">تطبيقات</div>
+            </div>
+        </div>
+
+        <div class="status">
+            <h2>✅ النظام يعمل بنجاح!</h2>
+            <p>هذا الموقع تم إنشاؤه ونشره تلقائياً</p>
+        </div>
+
+        <div style="margin-top: 30px;">
+            <a href="#" class="btn">تواصل معنا</a>
+            <a href="#" class="btn">المزيد</a>
+        </div>
+
+        <p style="margin-top: 30px; color: #999; font-size: 0.8em;">
+            MiniMax Agent © 2024 - جميع الحقوق محفوظة
+        </p>
+    </div>
+
+    <script>
+        // عرض وقت النشر
+        document.getElementById('deploy-time').textContent = new Date().toLocaleString('ar-SA');
+    </script>
+</body>
+</html>
